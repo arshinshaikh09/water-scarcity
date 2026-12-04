@@ -3,30 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AQUA — Every Drop Matters. Learn about global water scarcity, why clean drinking water is essential, verified WHO/UNICEF/UN-Water statistics, solutions, and how you can help conserve water.">
-  <title>AQUA — Water Scarcity &amp; Access to Clean Water | Every Drop Matters</title>
+  <meta name="description" content="AQUA — Every Drop Matters. Concise guide to global water scarcity, verified facts, practical solutions, and a community water issue reporting form.">
+  <title>AQUA — Water Scarcity &amp; Clean Water | Every Drop Matters</title>
 
-  <!-- Google Fonts for clean, modern editorial typography (with reliable system font fallbacks in CSS) -->
+  <!-- Modern Typography (with clean system font fallbacks) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- External Stylesheet (HTML and CSS kept cleanly separated) -->
+  <!-- External Stylesheet (Pure HTML5 + CSS3, No JavaScript) -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- =========================================================
-       SECTION 1: STICKY NAVIGATION BAR
-       Pure CSS responsive navbar (uses a hidden checkbox toggle
-       on mobile screens — zero JavaScript required).
+       NAVIGATION BAR (Sticky + Pure CSS Mobile Menu)
   ========================================================== -->
   <header class="site-header">
     <div class="container nav-container">
-      <!-- Brand Logo & Tagline -->
       <a href="#home" class="brand" aria-label="AQUA Home">
         <span class="brand-icon" aria-hidden="true">
-          <!-- Crisp inline SVG water droplet emblem -->
           <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M16 3C16 3 6.5 13.4 6.5 20C6.5 25.2467 10.7533 29.5 16 29.5C21.2467 29.5 25.5 25.2467 25.5 20C25.5 13.4 16 3 16 3Z" fill="currentColor"/>
             <path d="M12.2 19.8C12.2 22.1 13.8 24.2 16 24.7" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
@@ -38,7 +34,7 @@
         </span>
       </a>
 
-      <!-- Pure CSS Mobile Menu Toggle (No JavaScript) -->
+      <!-- Pure CSS Mobile Menu Toggle -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
       <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
         <span></span>
@@ -46,15 +42,13 @@
         <span></span>
       </label>
 
-      <!-- Main Navigation Links using HTML Section IDs -->
       <nav class="main-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
           <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#causes" class="nav-link">Causes</a></li>
           <li><a href="#facts" class="nav-link">Facts</a></li>
           <li><a href="#solutions" class="nav-link">Solutions</a></li>
-          <li><a href="#take-action" class="nav-link nav-cta">Take Action</a></li>
+          <li><a href="#report" class="nav-link nav-cta">Report Issue</a></li>
         </ul>
       </nav>
     </div>
@@ -63,557 +57,335 @@
   <main>
 
     <!-- =========================================================
-         SECTION 2: HERO SECTION
-         Modern split layout with text on the left and a high-impact
-         clean water photograph on the right, over a soft water-tinted
-         background canvas.
+         SECTION 1: HERO
+         Compact split layout on desktop, clean vertical stack on mobile.
     ========================================================== -->
     <section id="home" class="hero">
       <div class="container hero-grid">
-        <!-- Left Column: Hero Message & Call-to-Action Buttons -->
         <div class="hero-content">
           <p class="eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            Global Clean Water Awareness
+            Clean Water Awareness
           </p>
           <h1 class="hero-title">Water is Life.<br>Don't Let It Run Dry.</h1>
           <p class="hero-description">
-            Clean drinking water is the foundation of human health, thriving ecosystems, and food security. Yet billions of people around the world face daily water shortages. Understanding the crisis is the first step toward protecting Earth's most precious resource.
+            Clean drinking water sustains human health, food, and ecosystems—yet 1 in 4 people worldwide still lack safely managed water at home. Learn the facts, conserve daily, and report local water issues.
           </p>
 
-          <!-- Primary & Secondary Hero Buttons -->
           <div class="hero-actions">
-            <a href="#about" class="btn btn-primary">Explore the Issue</a>
-            <a href="#take-action" class="btn btn-secondary">Learn How to Help</a>
-          </div>
-
-          <!-- Quick Verified Context Strip -->
-          <div class="hero-highlights" aria-label="Key global water facts">
-            <div class="highlight-item">
-              <strong class="highlight-number">1 in 4</strong>
-              <span class="highlight-label">people lack safely managed drinking water at home</span>
-            </div>
-            <div class="highlight-divider" aria-hidden="true"></div>
-            <div class="highlight-item">
-              <strong class="highlight-number">50%</strong>
-              <span class="highlight-label">of the world faces severe scarcity part of each year</span>
-            </div>
+            <a href="#causes" class="btn btn-primary">Explore the Issue</a>
+            <a href="#report" class="btn btn-secondary">Report a Problem</a>
           </div>
         </div>
 
-        <!-- Right Column: Editorial Water Photograph -->
         <div class="hero-media">
           <figure class="hero-figure">
             <img
               src="images/hero-water.jpg"
-              alt="Crystal-clear fresh drinking water pouring gently into cupped human hands in natural sunlight"
+              alt="Crystal-clear fresh drinking water pouring into cupped human hands"
               class="hero-image"
             >
-            <figcaption class="hero-caption">
-              <span class="caption-badge">Essential Resource</span>
-              Safe, accessible freshwater sustains every community on Earth.
-            </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SECTION 3: WHAT IS WATER SCARCITY?
-         Simple educational overview covering the definition,
-         physical vs. economic water scarcity, and why clean water matters.
+         SECTION 2: WHAT IS WATER SCARCITY & MAIN CAUSES
+         Combines a concise overview with the 4 root causes.
     ========================================================== -->
-    <section id="about" class="section section-white">
+    <section id="causes" class="section section-white">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Understanding the Crisis</span>
-          <h2 class="section-title">What is Water Scarcity?</h2>
+          <span class="section-label">The Problem</span>
+          <h2 class="section-title">What Causes Water Scarcity?</h2>
           <p class="section-subtitle">
-            Water scarcity happens when the demand for clean, usable water exceeds the available supply in a region—or when communities cannot safely access the water around them.
+            Water scarcity happens when clean freshwater demand exceeds natural supply (<strong>physical scarcity</strong>) or when communities lack pipes and treatment systems to access safe water (<strong>economic scarcity</strong>).
           </p>
         </div>
 
-        <div class="about-layout">
-          <!-- Left Column: Documentary Image -->
-          <div class="about-media">
-            <figure class="about-figure">
-              <img
-                src="images/water-scarcity.jpg"
-                alt="Sun-baked dry cracked earth beside a narrow shallow stream winding through an arid landscape"
-                class="about-image"
-              >
-              <figcaption class="about-caption">
-                As rivers shrink and droughts lengthen, fertile landscapes and local water supplies come under severe strain.
-              </figcaption>
-            </figure>
+        <div class="causes-layout">
+          <!-- Visual Anchor -->
+          <figure class="feature-photo">
+            <img
+              src="images/water-scarcity.jpg"
+              alt="Dry cracked earth next to a narrow blue stream in an arid landscape"
+              class="scarcity-image"
+            >
+            <figcaption class="photo-caption">
+              Water shortages harm human health, shrink farm harvests, disrupt education, and dry out vital wildlife habitats.
+            </figcaption>
+          </figure>
+
+          <!-- 4 Compact Cause Cards -->
+          <div class="causes-grid">
+            <article class="info-card">
+              <div class="icon-box icon-ocean" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"/>
+                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+                </svg>
+              </div>
+              <h3 class="card-title">Climate Change</h3>
+              <p class="card-text">Longer droughts, erratic rainfall, and melting glaciers shrink rivers and reservoirs.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="icon-box icon-ocean" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                  <path d="M9.5 14.5l5-5M14.5 14.5l-5-5"/>
+                </svg>
+              </div>
+              <h3 class="card-title">Water Pollution</h3>
+              <p class="card-text">Untreated sewage, plastics, and chemical runoff make freshwater unsafe to drink.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="icon-box icon-ocean" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                </svg>
+              </div>
+              <h3 class="card-title">Population Growth</h3>
+              <p class="card-text">Growing cities steadily increase demand for drinking water, sanitation, and food.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="icon-box icon-ocean" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10h11a4 4 0 0 1 4 4v1"/>
+                  <path d="M7 10V6h6M10 6V4"/>
+                  <path d="M18 18.5a2.5 2.5 0 1 1-5 0c0-1.6 2.5-4 2.5-4s2.5 2.4 2.5 4z"/>
+                </svg>
+              </div>
+              <h3 class="card-title">Excessive Usage</h3>
+              <p class="card-text">Leaky pipes, inefficient irrigation, and daily waste drain aquifers faster than nature refills them.</p>
+            </article>
           </div>
-
-          <!-- Right Column: Clear Definitions & Comparison -->
-          <div class="about-content">
-            <div class="about-intro">
-              <h3>Two Forms of Water Scarcity</h3>
-              <p>
-                Although roughly 71% of Earth's surface is covered by water, only a tiny fraction is accessible freshwater suitable for drinking and farming. Experts classify water scarcity into two main categories:
-              </p>
-            </div>
-
-            <!-- Physical vs. Economic Scarcity Cards -->
-            <div class="scarcity-types">
-              <article class="type-card type-physical">
-                <div class="type-badge">Physical Scarcity</div>
-                <h4>Limited Natural Supply</h4>
-                <p>
-                  Occurs when natural freshwater resources are insufficient to meet regional demand. Arid climates, prolonged droughts, and over-pumped underground aquifers are common drivers.
-                </p>
-              </article>
-
-              <article class="type-card type-economic">
-                <div class="type-badge">Economic Scarcity</div>
-                <h4>Lack of Safe Infrastructure</h4>
-                <p>
-                  Occurs when water exists in local rivers or lakes, but inadequate funding, weak management, or missing pipes and treatment plants prevent people from accessing safe drinking water.
-                </p>
-              </article>
-            </div>
-
-            <!-- Why Access to Clean Drinking Water Matters -->
-            <div class="clean-water-callout">
-              <h4>Why Access to Clean Drinking Water Matters</h4>
-              <p>
-                Recognized by the United Nations as a basic human right, safe drinking water prevents deadly waterborne diseases, supports healthy child development, allows students to stay in school, and enables communities to grow food and build resilient local economies.
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SECTION 4: CAUSES OF WATER SCARCITY
-         Four structured cards with crisp SVG icons and concise explanations.
-    ========================================================== -->
-    <section id="causes" class="section section-aqua">
-      <div class="container">
-        <div class="section-header section-header-center">
-          <span class="section-label">Root Drivers</span>
-          <h2 class="section-title">Causes of Water Scarcity</h2>
-          <p class="section-subtitle">
-            Water shortages rarely stem from a single factor. Environmental changes and human activities interact to strain freshwater sources worldwide.
-          </p>
-        </div>
-
-        <div class="cards-grid four-col-grid">
-          <!-- Cause 1: Climate Change -->
-          <article class="feature-card">
-            <div class="icon-box icon-ocean" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-              </svg>
-            </div>
-            <h3 class="card-title">Climate Change</h3>
-            <p class="card-text">
-              Rising global temperatures intensify droughts, shift seasonal rainfall, accelerate evaporation from reservoirs, and shrink mountain glaciers that feed major river basins.
-            </p>
-          </article>
-
-          <!-- Cause 2: Water Pollution -->
-          <article class="feature-card">
-            <div class="icon-box icon-ocean" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
-                <path d="M9.5 14.5l5-5M14.5 14.5l-5-5"/>
-              </svg>
-            </div>
-            <h3 class="card-title">Water Pollution</h3>
-            <p class="card-text">
-              Untreated sewage, agricultural fertilizer runoff, plastic debris, and industrial chemicals contaminate rivers and groundwater, rendering available water unsafe for drinking.
-            </p>
-          </article>
-
-          <!-- Cause 3: Population Growth -->
-          <article class="feature-card">
-            <div class="icon-box icon-ocean" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                <circle cx="9" cy="7" r="4"/>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-              </svg>
-            </div>
-            <h3 class="card-title">Population Growth</h3>
-            <p class="card-text">
-              Rapid urbanization and a growing global population steadily increase demand for household drinking water, sanitation systems, energy generation, and food production.
-            </p>
-          </article>
-
-          <!-- Cause 4: Excessive Water Usage -->
-          <article class="feature-card">
-            <div class="icon-box icon-ocean" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 10h11a4 4 0 0 1 4 4v1"/>
-                <path d="M7 10V6h6"/>
-                <path d="M10 6V4"/>
-                <path d="M18 18.5c0 1.4-1.1 2.5-2.5 2.5S13 19.9 13 18.5c0-1.6 2.5-4 2.5-4s2.5 2.4 2.5 4z"/>
-              </svg>
-            </div>
-            <h3 class="card-title">Excessive Water Usage</h3>
-            <p class="card-text">
-              Inefficient flood irrigation, aging leaky municipal pipes, and wasteful daily habits extract freshwater from aquifers and rivers faster than nature can replenish them.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SECTION 5: IMPACT OF WATER SCARCITY
-         2x2 card layout illustrating human, agricultural, educational,
-         and ecological impacts.
-    ========================================================== -->
-    <section id="impact" class="section section-white">
-      <div class="container">
-        <div class="section-header section-header-center">
-          <span class="section-label">Why It Matters</span>
-          <h2 class="section-title">Impact of Water Scarcity</h2>
-          <p class="section-subtitle">
-            When clean water becomes scarce, the ripple effects touch every part of human life and the natural world.
-          </p>
-        </div>
-
-        <div class="cards-grid two-col-grid">
-          <!-- Impact 1: Human Health -->
-          <article class="impact-card">
-            <div class="impact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-                <path d="M12 7v6M9 10h6"/>
-              </svg>
-            </div>
-            <div class="impact-body">
-              <h3 class="card-title">Human Health</h3>
-              <p class="card-text">
-                Without safe drinking water, families are often forced to rely on contaminated sources. This spreads preventable waterborne diseases such as cholera, typhoid, and diarrhoea, while limiting handwashing and hospital hygiene.
-              </p>
-            </div>
-          </article>
-
-          <!-- Impact 2: Agriculture and Food Production -->
-          <article class="impact-card">
-            <div class="impact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22V10"/>
-                <path d="M12 10C12 6 8.5 3 4 3c0 4.5 3 8 8 7Z"/>
-                <path d="M12 13c0-4 3.5-7 8-7 0 4.5-3 8-8 7Z"/>
-              </svg>
-            </div>
-            <div class="impact-body">
-              <h3 class="card-title">Agriculture &amp; Food Production</h3>
-              <p class="card-text">
-                Crops and livestock depend heavily on reliable irrigation. Prolonged water shortages shrink harvests, lower farmer incomes, raise global food prices, and push vulnerable regions closer to food insecurity.
-              </p>
-            </div>
-          </article>
-
-          <!-- Impact 3: Education and Daily Life -->
-          <article class="impact-card">
-            <div class="impact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-              </svg>
-            </div>
-            <div class="impact-body">
-              <h3 class="card-title">Education &amp; Daily Life</h3>
-              <p class="card-text">
-                In households without water on premises, women and girls disproportionately spend hours walking to fetch water each day—taking away precious time from school attendance, employment, and rest.
-              </p>
-            </div>
-          </article>
-
-          <!-- Impact 4: Environment and Wildlife -->
-          <article class="impact-card">
-            <div class="impact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12Z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <div class="impact-body">
-              <h3 class="card-title">Environment &amp; Wildlife</h3>
-              <p class="card-text">
-                Depleted rivers, drying wetlands, and shrinking lakes destroy critical freshwater habitats. Biodiversity declines rapidly, and ecosystems lose their natural ability to filter water and buffer against droughts and floods.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SECTION 6: WATER FACTS AND STATISTICS
-         Verified global statistics from WHO, UNICEF (JMP), and UN-Water.
-         Every card explicitly cites its reliable source and year.
+         SECTION 3: KEY VERIFIED FACTS & STATISTICS
+         4 punchy, verified metrics from WHO, UNICEF, and UN-Water.
     ========================================================== -->
     <section id="facts" class="section section-navy">
       <div class="container">
         <div class="section-header section-header-center section-header-light">
-          <span class="section-label section-label-light">Verified Global Data</span>
-          <h2 class="section-title">Water Facts &amp; Statistics</h2>
+          <span class="section-label section-label-light">Verified Data</span>
+          <h2 class="section-title">Global Water Facts</h2>
           <p class="section-subtitle">
-            Global monitoring by the World Health Organization, UNICEF, and UN-Water reveals the true scale of today's freshwater challenge.
+            Key figures reported by WHO, UNICEF, and UN-Water.
           </p>
         </div>
 
         <div class="stats-grid">
-          <!-- Stat 1 -->
           <article class="stat-card">
-            <p class="stat-number">2.1 Billion</p>
-            <p class="stat-description">
-              People globally still lack access to safely managed drinking water at home—about 1 in 4 people worldwide.
-            </p>
-            <p class="stat-source">Source: WHO / UNICEF JMP, 2025</p>
+            <p class="stat-number">2.1B</p>
+            <p class="stat-description">People lack safely managed drinking water at home.</p>
+            <p class="stat-source">WHO / UNICEF JMP, 2025</p>
           </article>
 
-          <!-- Stat 2 -->
           <article class="stat-card">
             <p class="stat-number">50%</p>
-            <p class="stat-description">
-              Roughly half of the world's population experiences severe water scarcity for at least part of the year.
-            </p>
-            <p class="stat-source">Source: UNESCO / UN-Water, 2024</p>
+            <p class="stat-description">Of the world faces severe water scarcity part of the year.</p>
+            <p class="stat-source">UNESCO / UN-Water, 2024</p>
           </article>
 
-          <!-- Stat 3 -->
           <article class="stat-card">
             <p class="stat-number">~70%</p>
-            <p class="stat-description">
-              Approximate share of all global freshwater withdrawals used by agriculture for irrigation and food production.
-            </p>
-            <p class="stat-source">Source: UNESCO / UN-Water, 2024</p>
+            <p class="stat-description">Of global freshwater withdrawals go to agriculture.</p>
+            <p class="stat-source">UNESCO / UN-Water, 2024</p>
           </article>
 
-          <!-- Stat 4 -->
           <article class="stat-card">
-            <p class="stat-number">505,000</p>
-            <p class="stat-description">
-              Estimated diarrhoeal deaths each year caused by microbiologically contaminated drinking water.
-            </p>
-            <p class="stat-source">Source: World Health Organization (WHO), 2023</p>
-          </article>
-
-          <!-- Stat 5 -->
-          <article class="stat-card">
-            <p class="stat-number">106 Million</p>
-            <p class="stat-description">
-              People around the world still drink directly from untreated surface water sources such as rivers, lakes, and ponds.
-            </p>
-            <p class="stat-source">Source: WHO / UNICEF JMP, 2025</p>
-          </article>
-
-          <!-- Stat 6 -->
-          <article class="stat-card">
-            <p class="stat-number">1 in 4</p>
-            <p class="stat-description">
-              About a quarter of the global population faces "extremely high" water stress, consuming over 80% of annual renewable supply.
-            </p>
-            <p class="stat-source">Source: UNESCO / UN-Water, 2024</p>
+            <p class="stat-number">505K</p>
+            <p class="stat-description">Estimated annual diarrhoeal deaths from unsafe water.</p>
+            <p class="stat-source">WHO, 2023</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SECTION 7: SOLUTIONS TO WATER SCARCITY
-         Four actionable, hopeful solution cards highlighting
-         practical global and community strategies.
+         SECTION 4: SOLUTIONS & EVERYDAY ACTION
+         Combines 4 practical solutions with an interactive
+         pure-CSS daily water-saving checklist.
     ========================================================== -->
     <section id="solutions" class="section section-aqua">
       <div class="container">
         <div class="section-header section-header-center">
-          <span class="section-label">Pathways Forward</span>
-          <h2 class="section-title">Solutions to Water Scarcity</h2>
+          <span class="section-label">Take Action</span>
+          <h2 class="section-title">Solutions &amp; How You Can Help</h2>
           <p class="section-subtitle">
-            Smart water stewardship, modern conservation systems, and cleaner practices can protect freshwater supplies for future generations.
+            Small actions today can save water for tomorrow.
           </p>
         </div>
 
-        <div class="cards-grid four-col-grid">
-          <!-- Solution 1: Rainwater Harvesting -->
+        <!-- 4 Solutions -->
+        <div class="solutions-grid">
           <article class="solution-card">
-            <div class="solution-top">
-              <span class="solution-step">01</span>
-              <div class="icon-box icon-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/>
-                  <path d="M8 19v2M12 17v4M16 19v2"/>
-                </svg>
-              </div>
-            </div>
+            <span class="solution-num">01</span>
             <h3 class="card-title">Rainwater Harvesting</h3>
-            <p class="card-text">
-              Collecting and storing rainwater from rooftops and catchment surfaces provides an affordable local supply for gardening, cleaning, agriculture, and replenishing groundwater.
-            </p>
+            <p class="card-text">Capture roof rainwater in clean barrels for gardens, cleaning, and groundwater recharge.</p>
           </article>
 
-          <!-- Solution 2: Water Recycling -->
           <article class="solution-card">
-            <div class="solution-top">
-              <span class="solution-step">02</span>
-              <div class="icon-box icon-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
-                  <path d="M3 3v5h5"/>
-                  <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
-                  <path d="M16 16h5v5"/>
-                </svg>
-              </div>
-            </div>
+            <span class="solution-num">02</span>
             <h3 class="card-title">Water Recycling</h3>
-            <p class="card-text">
-              Safely treating and reusing household greywater and industrial wastewater for landscaping, farming, and cooling systems significantly reduces demand on natural rivers and aquifers.
-            </p>
+            <p class="card-text">Treat and reuse household greywater and industrial water for landscaping and irrigation.</p>
           </article>
 
-          <!-- Solution 3: Preventing Water Pollution -->
           <article class="solution-card">
-            <div class="solution-top">
-              <span class="solution-step">03</span>
-              <div class="icon-box icon-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
-                  <path d="m9 12 2 2 4-4"/>
-                </svg>
-              </div>
-            </div>
-            <h3 class="card-title">Preventing Water Pollution</h3>
-            <p class="card-text">
-              Expanding wastewater treatment, adopting eco-friendly farming methods, and reducing plastic and chemical dumping keep rivers, lakes, and groundwater clean at the source.
-            </p>
+            <span class="solution-num">03</span>
+            <h3 class="card-title">Prevent Pollution</h3>
+            <p class="card-text">Keep oils, harsh chemicals, and plastic waste out of household drains and waterways.</p>
           </article>
 
-          <!-- Solution 4: Responsible Water Consumption -->
           <article class="solution-card">
-            <div class="solution-top">
-              <span class="solution-step">04</span>
-              <div class="icon-box icon-green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
-                  <path d="m9.5 14.5 1.8 1.8 3.7-3.8"/>
-                </svg>
-              </div>
-            </div>
-            <h3 class="card-title">Responsible Water Consumption</h3>
-            <p class="card-text">
-              Installing water-efficient fixtures, switching to precision drip irrigation in farming, and practicing mindful everyday water habits help stretch limited supplies further.
-            </p>
+            <span class="solution-num">04</span>
+            <h3 class="card-title">Responsible Usage</h3>
+            <p class="card-text">Use water-saving fixtures, drip irrigation, and mindful habits in everyday routines.</p>
           </article>
+        </div>
+
+        <!-- Compact Interactive Pure-CSS Checklist -->
+        <div class="checklist-banner">
+          <div class="checklist-intro">
+            <h3>Your Daily Checklist</h3>
+            <p>Tap habits you practice today:</p>
+          </div>
+          <ul class="checklist-pills">
+            <li>
+              <input type="checkbox" id="habit-1" class="habit-checkbox">
+              <label for="habit-1" class="habit-pill"><span class="pill-check" aria-hidden="true"></span>Turn off taps when not in use</label>
+            </li>
+            <li>
+              <input type="checkbox" id="habit-2" class="habit-checkbox">
+              <label for="habit-2" class="habit-pill"><span class="pill-check" aria-hidden="true"></span>Fix leaking taps quickly</label>
+            </li>
+            <li>
+              <input type="checkbox" id="habit-3" class="habit-checkbox">
+              <label for="habit-3" class="habit-pill"><span class="pill-check" aria-hidden="true"></span>Take shorter showers</label>
+            </li>
+            <li>
+              <input type="checkbox" id="habit-4" class="habit-checkbox">
+              <label for="habit-4" class="habit-pill"><span class="pill-check" aria-hidden="true"></span>Collect rainwater where practical</label>
+            </li>
+            <li>
+              <input type="checkbox" id="habit-5" class="habit-checkbox">
+              <label for="habit-5" class="habit-pill"><span class="pill-check" aria-hidden="true"></span>Avoid polluting water sources</label>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         SECTION 8: HOW CAN YOU HELP?
-         Interactive pure-CSS water-saving checklist (users can
-         check off items with standard HTML checkboxes—no JS!)
-         paired with an inspiring conservation banner.
+         SECTION 5: REPORT A WATER PROBLEM
+         Clean, mobile-friendly pure HTML5 + CSS3 community report form.
+         Submitting validates required fields and shows a pure-CSS
+         confirmation banner via the #report-submitted target state.
     ========================================================== -->
-    <section id="take-action" class="section section-white">
+    <section id="report" class="section section-white">
       <div class="container">
-        <div class="section-header section-header-center">
-          <span class="section-label">Everyday Conservation</span>
-          <h2 class="section-title">How Can You Help?</h2>
-          <p class="section-subtitle">
-            Protecting clean water starts at home. Check off the water-saving habits you can practice today and share them with your community.
-          </p>
-        </div>
+        <div class="report-wrapper">
+          <!-- Left Info Column -->
+          <div class="report-info">
+            <span class="section-label">Community Voice</span>
+            <h2 class="section-title">Report a Water Problem</h2>
+            <p class="report-text">
+              Spotted a burst pipe, contaminated drinking water, severe shortage, or polluted waterway in your area? Use this form to log the issue clearly so it can be shared with local water authorities or community groups.
+            </p>
 
-        <div class="action-layout">
-          <!-- Left Column: Practical Interactive HTML+CSS Checklist -->
-          <div class="checklist-card">
-            <h3 class="checklist-heading">Your Daily Water-Saving Checklist</h3>
-            <p class="checklist-hint">Click any habit below to mark it complete:</p>
-
-            <ul class="checklist">
-              <li class="checklist-item">
-                <input type="checkbox" id="habit-1" class="habit-checkbox">
-                <label for="habit-1" class="habit-label">
-                  <span class="custom-check" aria-hidden="true"></span>
-                  <span class="habit-content">
-                    <strong>Turn off taps when not in use</strong>
-                    <span>Shut off the tap while brushing your teeth, lathering hands, or scrubbing dishes to save liters every day.</span>
-                  </span>
-                </label>
-              </li>
-
-              <li class="checklist-item">
-                <input type="checkbox" id="habit-2" class="habit-checkbox">
-                <label for="habit-2" class="habit-label">
-                  <span class="custom-check" aria-hidden="true"></span>
-                  <span class="habit-content">
-                    <strong>Fix leaking taps</strong>
-                    <span>Repair dripping faucets, loose pipe fittings, and running toilets promptly—even a slow drip wastes thousands of liters a year.</span>
-                  </span>
-                </label>
-              </li>
-
-              <li class="checklist-item">
-                <input type="checkbox" id="habit-3" class="habit-checkbox">
-                <label for="habit-3" class="habit-label">
-                  <span class="custom-check" aria-hidden="true"></span>
-                  <span class="habit-content">
-                    <strong>Use water responsibly</strong>
-                    <span>Take shorter showers, run full laundry and dishwasher loads, and water outdoor plants early in the morning to reduce evaporation.</span>
-                  </span>
-                </label>
-              </li>
-
-              <li class="checklist-item">
-                <input type="checkbox" id="habit-4" class="habit-checkbox">
-                <label for="habit-4" class="habit-label">
-                  <span class="custom-check" aria-hidden="true"></span>
-                  <span class="habit-content">
-                    <strong>Collect rainwater where practical</strong>
-                    <span>Use clean buckets or a covered rain barrel to gather roof runoff for watering gardens, potted plants, and outdoor cleaning.</span>
-                  </span>
-                </label>
-              </li>
-
-              <li class="checklist-item">
-                <input type="checkbox" id="habit-5" class="habit-checkbox">
-                <label for="habit-5" class="habit-label">
-                  <span class="custom-check" aria-hidden="true"></span>
-                  <span class="habit-content">
-                    <strong>Avoid polluting water sources</strong>
-                    <span>Never pour cooking oils, paints, harsh chemicals, or expired medicines down drains, and keep litter away from storm drains and rivers.</span>
-                  </span>
-                </label>
-              </li>
+            <ul class="report-tips">
+              <li><strong>Be specific:</strong> Include your street, landmark, or village name.</li>
+              <li><strong>Note urgency:</strong> Flag active leaks or unsafe drinking water right away.</li>
+              <li><strong>Stay safe:</strong> Avoid direct contact with visibly polluted water.</li>
             </ul>
           </div>
 
-          <!-- Right Column: Inspiring Conservation Message Card -->
-          <aside class="pledge-card" aria-label="Inspiring conservation message">
-            <div class="pledge-icon" aria-hidden="true">
-              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M16 3C16 3 6.5 13.4 6.5 20C6.5 25.2467 10.7533 29.5 16 29.5C21.2467 29.5 25.5 25.2467 25.5 20C25.5 13.4 16 3 16 3Z" fill="currentColor"/>
-                <path d="M12.2 19.8C12.2 22.1 13.8 24.2 16 24.7" stroke="#073B4C" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
+          <!-- Right Form Column -->
+          <div class="report-card">
+            <!-- Pure CSS Confirmation Message (appears after submitting form) -->
+            <div id="report-submitted" class="report-success" role="status">
+              <div class="success-icon" aria-hidden="true">&#10003;</div>
+              <div>
+                <h4>Report Recorded</h4>
+                <p>Thank you for speaking up for clean water! Your issue details have been logged.</p>
+                <a href="#report" class="reset-link">Submit another report</a>
+              </div>
             </div>
-            <span class="pledge-eyebrow">Every Drop Matters</span>
-            <blockquote class="pledge-quote">
-              “Small Actions Today Can Save Water for Tomorrow.”
-            </blockquote>
-            <p class="pledge-text">
-              When millions of households, schools, and communities treat freshwater as the finite treasure it is, everyday choices add up to lasting global change.
-            </p>
-            <div class="pledge-stats">
-              <div class="pledge-pill">Conserve at Home</div>
-              <div class="pledge-pill">Protect Waterways</div>
-              <div class="pledge-pill">Spread Awareness</div>
-            </div>
-            <a href="#facts" class="btn btn-green">Review the Global Facts</a>
-          </aside>
+
+            <form action="#report-submitted" method="get" class="report-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="reporter-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="reporter-name"
+                    name="name"
+                    placeholder="e.g., Amina Khan"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="reporter-location">City / Area</label>
+                  <input
+                    type="text"
+                    id="reporter-location"
+                    name="location"
+                    placeholder="e.g., Sector 4, Pune"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="issue-type">Type of Water Problem</label>
+                <select id="issue-type" name="issue" required>
+                  <option value="" disabled selected>Select an issue...</option>
+                  <option value="shortage">Water Shortage / No Supply</option>
+                  <option value="leak">Leaking Pipe or Broken Tap</option>
+                  <option value="contamination">Dirty / Contaminated Drinking Water</option>
+                  <option value="pollution">Polluted River, Lake, or Drain</option>
+                  <option value="other">Other Water Issue</option>
+                </select>
+              </div>
+
+              <fieldset class="form-group urgency-group">
+                <legend>Urgency Level</legend>
+                <div class="urgency-options">
+                  <input type="radio" id="urgency-low" name="urgency" value="low">
+                  <label for="urgency-low" class="urgency-pill">Low</label>
+
+                  <input type="radio" id="urgency-medium" name="urgency" value="medium" checked>
+                  <label for="urgency-medium" class="urgency-pill">Medium</label>
+
+                  <input type="radio" id="urgency-high" name="urgency" value="urgent">
+                  <label for="urgency-high" class="urgency-pill">Urgent</label>
+                </div>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="issue-details">Describe the Problem</label>
+                <textarea
+                  id="issue-details"
+                  name="details"
+                  rows="3"
+                  placeholder="Share what is happening and how long it has been going on..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Submit Water Report</button>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -621,14 +393,11 @@
   </main>
 
   <!-- =========================================================
-       SECTION 9: FOOTER
-       Brand summary, quick section links, verified references,
-       and copyright notice.
+       COMPACT FOOTER
   ========================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <!-- Column 1: Brand & Short Description -->
+      <div class="footer-top">
         <div class="footer-brand">
           <a href="#home" class="brand brand-light" aria-label="AQUA Home">
             <span class="brand-icon" aria-hidden="true">
@@ -642,45 +411,22 @@
               <span class="brand-tagline">Every Drop Matters</span>
             </span>
           </a>
-          <p class="footer-description">
-            An educational environmental awareness resource dedicated to explaining global water scarcity, highlighting the right to clean drinking water, and encouraging everyday water conservation.
+          <p class="footer-note">
+            Data sources: WHO/UNICEF JMP (2025), UNESCO/UN-Water WWDR (2024), WHO Drinking-Water Fact Sheet (2023).
           </p>
         </div>
 
-        <!-- Column 2: Quick Navigation Links -->
-        <div class="footer-links">
-          <h3 class="footer-heading">Quick Links</h3>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">What is Water Scarcity?</a></li>
-            <li><a href="#causes">Causes</a></li>
-            <li><a href="#impact">Impact</a></li>
-            <li><a href="#facts">Facts &amp; Statistics</a></li>
-            <li><a href="#solutions">Solutions</a></li>
-            <li><a href="#take-action">How Can You Help?</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 3: Sources & References -->
-        <div class="footer-sources">
-          <h3 class="footer-heading">Sources &amp; References</h3>
-          <ul>
-            <li>
-              <strong>WHO / UNICEF JMP (2025)</strong> — <em>Progress on Household Drinking Water and Sanitation 2000–2024</em>
-            </li>
-            <li>
-              <strong>UNESCO / UN-Water (2024)</strong> — <em>United Nations World Water Development Report: Water for Prosperity and Peace</em>
-            </li>
-            <li>
-              <strong>World Health Organization (2023)</strong> — <em>Drinking-Water Fact Sheet</em>
-            </li>
-          </ul>
-        </div>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#causes">Causes</a>
+          <a href="#facts">Facts</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#report">Report Issue</a>
+        </nav>
       </div>
 
-      <!-- Footer Bottom Bar -->
       <div class="footer-bottom">
-        <p>&copy; 2026 AQUA — Every Drop Matters. Educational Water Awareness Project. Built with HTML5 &amp; CSS3.</p>
+        <p>&copy; 2026 AQUA — Every Drop Matters.</p>
         <a href="#home" class="back-to-top">Back to top &uarr;</a>
       </div>
     </div>
